@@ -1,0 +1,6 @@
+{
+  "name": "新丝路商务汉语",
+  "description": "新丝路《中级速成商务汉语 II》全十课交互式学习应用，包含课文对话、拼音与朗读、生词卡片、语法点解析、填空与配对练习及复习测试。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
